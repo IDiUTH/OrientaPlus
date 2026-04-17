@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "527172818986",
+    "project_id": "orientaplus-2429a",
+    "storage_bucket": "orientaplus-2429a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:527172818986:android:b1f1c254428e213fdb8b53",
+        "android_client_info": {
+          "package_name": "com.example.orienta_plus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrQRf0ipvmwZWFng5TbQB6itZ0VRcl5Ik"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
