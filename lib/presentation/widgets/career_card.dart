@@ -13,6 +13,8 @@ class CareerCard extends StatelessWidget {
   final Career career;
   final VoidCallback onTap;
 
+    
+
   IconData _getIconData(String iconName) {
     switch (iconName) {
       case 'computer':
@@ -68,6 +70,7 @@ class CareerCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final color = _parseColor(career.colorHex);
+    
 
     return InkWell(
       borderRadius: BorderRadius.circular(22),

@@ -1,0 +1,48 @@
+import '../../domain/entities/pet_report.dart';
+
+const List<PetReport> mockPetReports = [
+  PetReport(
+    id: 'p1',
+    name: 'Luna',
+    species: 'Perro',
+    description: 'Perrita pequeña, amigable, color café claro.',
+    latitude: 14.0723,
+    longitude: -87.1921,
+    locationText: 'Colonia Palmira, Tegucigalpa',
+    contactName: 'María',
+    imageUrl: 'https://images.unsplash.com/photo-1517849845537-4d257902454a',
+  ),
+  PetReport(
+    id: 'p2',
+    name: 'Milo',
+    species: 'Gato',
+    description: 'Gato gris con collar azul, algo asustado.',
+    latitude: 14.0810,
+    longitude: -87.2065,
+    locationText: 'Boulevard Morazán, Tegucigalpa',
+    contactName: 'Carlos',
+    imageUrl: 'https://images.unsplash.com/photo-1519052537078-e6302a4968d4',
+  ),
+  PetReport(
+    id: 'p3',
+    name: 'Rocky',
+    species: 'Perro',
+    description: 'Perro mediano, blanco con manchas negras.',
+    latitude: 14.0899,
+    longitude: -87.1802,
+    locationText: 'Kennedy, Tegucigalpa',
+    contactName: 'Andrea',
+    imageUrl: 'https://images.unsplash.com/photo-1548199973-03cce0bbc87b',
+  ),
+  PetReport(
+    id: 'p4',
+    name: 'Nina',
+    species: 'Gato',
+    description: 'Gatita blanca, muy dócil, desapareció anoche.',
+    latitude: 14.0654,
+    longitude: -87.1768,
+    locationText: 'Residencial Centroamérica',
+    contactName: 'José',
+    imageUrl: 'https://images.unsplash.com/photo-1511044568932-338cba0ad803',
+  ),
+];

@@ -8,6 +8,7 @@ const List<Career> mockCareers = [
     description: 'Desarrolla software, apps, plataformas y soluciones digitales.',
     iconName: 'computer',
     colorHex: '#1B3A6B',
+    type: CareerType.technology,
     isFeatured: true,
   ),
   Career(
@@ -17,6 +18,7 @@ const List<Career> mockCareers = [
     description: 'Diagnostica, trata y previene enfermedades en pacientes.',
     iconName: 'medical',
     colorHex: '#17A589',
+    type: CareerType.health,
     isFeatured: true,
   ),
   Career(
@@ -26,6 +28,7 @@ const List<Career> mockCareers = [
     description: 'Defiende derechos y resuelve conflictos legales.',
     iconName: 'gavel',
     colorHex: '#E67E22',
+    type: CareerType.law,
     isFeatured: true,
   ),
   Career(
@@ -35,6 +38,7 @@ const List<Career> mockCareers = [
     description: 'Diseña espacios, edificios y entornos funcionales.',
     iconName: 'architecture',
     colorHex: '#1B3A6B',
+    type: CareerType.creative,
   ),
   Career(
     id: '5',
@@ -43,6 +47,7 @@ const List<Career> mockCareers = [
     description: 'Estudia la conducta humana y el bienestar emocional.',
     iconName: 'psychology',
     colorHex: '#17A589',
+    type: CareerType.health,
   ),
   Career(
     id: '6',
@@ -51,6 +56,7 @@ const List<Career> mockCareers = [
     description: 'Crea estrategias para conectar marcas con personas.',
     iconName: 'campaign',
     colorHex: '#E67E22',
+    type: CareerType.business,
   ),
   Career(
     id: '7',
@@ -59,6 +65,7 @@ const List<Career> mockCareers = [
     description: 'Comunica ideas mediante recursos visuales y digitales.',
     iconName: 'palette',
     colorHex: '#1B3A6B',
+    type: CareerType.creative,
   ),
   Career(
     id: '8',
@@ -67,6 +74,7 @@ const List<Career> mockCareers = [
     description: 'Gestiona organizaciones, procesos y equipos.',
     iconName: 'business',
     colorHex: '#17A589',
+    type: CareerType.business,
   ),
   Career(
     id: '9',
@@ -75,6 +83,7 @@ const List<Career> mockCareers = [
     description: 'Controla finanzas, impuestos y registros contables.',
     iconName: 'calculate',
     colorHex: '#E67E22',
+    type: CareerType.business,
   ),
   Career(
     id: '10',
@@ -83,6 +92,7 @@ const List<Career> mockCareers = [
     description: 'Investiga, redacta y comunica información de interés.',
     iconName: 'article',
     colorHex: '#1B3A6B',
+    type: CareerType.creative,
   ),
   Career(
     id: '11',
@@ -91,6 +101,7 @@ const List<Career> mockCareers = [
     description: 'Cuida la salud bucal y realiza tratamientos dentales.',
     iconName: 'health',
     colorHex: '#17A589',
+    type: CareerType.health,
   ),
   Career(
     id: '12',
@@ -99,6 +110,7 @@ const List<Career> mockCareers = [
     description: 'Diseña y construye obras de infraestructura.',
     iconName: 'construction',
     colorHex: '#E67E22',
+    type: CareerType.other,
   ),
   Career(
     id: '13',
@@ -107,6 +119,7 @@ const List<Career> mockCareers = [
     description: 'Forma estudiantes y mejora procesos de enseñanza.',
     iconName: 'school',
     colorHex: '#1B3A6B',
+    type: CareerType.other,
   ),
   Career(
     id: '14',
@@ -115,6 +128,7 @@ const List<Career> mockCareers = [
     description: 'Brinda atención y acompañamiento clínico a pacientes.',
     iconName: 'local_hospital',
     colorHex: '#17A589',
+    type: CareerType.health,
   ),
   Career(
     id: '15',
@@ -123,6 +137,7 @@ const List<Career> mockCareers = [
     description: 'Analiza diplomacia, cooperación y política global.',
     iconName: 'public',
     colorHex: '#E67E22',
+    type: CareerType.law,
   ),
   Career(
     id: '16',
@@ -131,6 +146,7 @@ const List<Career> mockCareers = [
     description: 'Estudia los seres vivos y su entorno.',
     iconName: 'biotech',
     colorHex: '#1B3A6B',
+    type: CareerType.health,
   ),
   Career(
     id: '17',
@@ -139,6 +155,7 @@ const List<Career> mockCareers = [
     description: 'Diseña experiencias y gestiona destinos turísticos.',
     iconName: 'flight_takeoff',
     colorHex: '#17A589',
+    type: CareerType.business,
   ),
   Career(
     id: '18',
@@ -147,6 +164,7 @@ const List<Career> mockCareers = [
     description: 'Optimiza procesos, calidad y productividad.',
     iconName: 'precision_manufacturing',
     colorHex: '#E67E22',
+    type: CareerType.technology,
   ),
   Career(
     id: '19',
@@ -155,6 +173,7 @@ const List<Career> mockCareers = [
     description: 'Cuida la salud y bienestar de los animales.',
     iconName: 'pets',
     colorHex: '#1B3A6B',
+    type: CareerType.health,
   ),
   Career(
     id: '20',
@@ -163,5 +182,6 @@ const List<Career> mockCareers = [
     description: 'Produce contenido visual, sonoro y multimedia.',
     iconName: 'movie',
     colorHex: '#17A589',
+    type: CareerType.creative,
   ),
 ];

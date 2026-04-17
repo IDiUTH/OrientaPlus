@@ -69,6 +69,30 @@ const Map<String, List<QuizQuestion>> mockCareerQuestions = {
         QuizOption(text: 'Me cuesta', points: 2),
       ],
     ),
+    QuizQuestion(
+      question: '¿Te gusta pensar paso a paso para encontrar soluciones?',
+      options: [
+        QuizOption(text: 'Sí, bastante', points: 10),
+        QuizOption(text: 'Más o menos', points: 6),
+        QuizOption(text: 'No mucho', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te interesa entender cómo funcionan las computadoras y sistemas?',
+      options: [
+        QuizOption(text: 'Sí, mucho', points: 10),
+        QuizOption(text: 'Algo', points: 6),
+        QuizOption(text: 'Poco', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te emociona la idea de trabajar en innovación y tecnología?',
+      options: [
+        QuizOption(text: 'Sí, totalmente', points: 10),
+        QuizOption(text: 'Un poco', points: 6),
+        QuizOption(text: 'No realmente', points: 2),
+      ],
+    ),
   ],
   '2': [
     QuizQuestion(
@@ -93,6 +117,30 @@ const Map<String, List<QuizQuestion>> mockCareerQuestions = {
         QuizOption(text: 'Sí, bastante', points: 10),
         QuizOption(text: 'Algo', points: 6),
         QuizOption(text: 'No mucho', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te interesa aprender sobre el cuerpo humano?',
+      options: [
+        QuizOption(text: 'Sí, bastante', points: 10),
+        QuizOption(text: 'Algo', points: 6),
+        QuizOption(text: 'No mucho', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te consideras una persona cuidadosa y observadora?',
+      options: [
+        QuizOption(text: 'Sí', points: 10),
+        QuizOption(text: 'A veces', points: 6),
+        QuizOption(text: 'No mucho', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te gustaría trabajar en hospitales, clínicas o brigadas de salud?',
+      options: [
+        QuizOption(text: 'Sí, mucho', points: 10),
+        QuizOption(text: 'Tal vez', points: 6),
+        QuizOption(text: 'No realmente', points: 2),
       ],
     ),
   ],
@@ -121,9 +169,132 @@ const Map<String, List<QuizQuestion>> mockCareerQuestions = {
         QuizOption(text: 'No mucho', points: 2),
       ],
     ),
+    QuizQuestion(
+      question: '¿Te gustaría mediar o resolver conflictos?',
+      options: [
+        QuizOption(text: 'Sí, bastante', points: 10),
+        QuizOption(text: 'Algo', points: 6),
+        QuizOption(text: 'No mucho', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te interesa hablar en público o debatir?',
+      options: [
+        QuizOption(text: 'Sí, mucho', points: 10),
+        QuizOption(text: 'A veces', points: 6),
+        QuizOption(text: 'No', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te gustaría trabajar defendiendo personas o instituciones?',
+      options: [
+        QuizOption(text: 'Sí, claro', points: 10),
+        QuizOption(text: 'Tal vez', points: 6),
+        QuizOption(text: 'No mucho', points: 2),
+      ],
+    ),
+  ],
+  '4': [
+    QuizQuestion(
+      question: '¿Te gusta diseñar espacios y estructuras?',
+      options: [
+        QuizOption(text: 'Sí, mucho', points: 10),
+        QuizOption(text: 'Algo', points: 6),
+        QuizOption(text: 'Poco', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te interesan los planos, edificios y ciudades?',
+      options: [
+        QuizOption(text: 'Sí, bastante', points: 10),
+        QuizOption(text: 'Algo', points: 6),
+        QuizOption(text: 'No mucho', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te gusta combinar creatividad con funcionalidad?',
+      options: [
+        QuizOption(text: 'Sí, totalmente', points: 10),
+        QuizOption(text: 'Más o menos', points: 6),
+        QuizOption(text: 'No mucho', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te gusta observar cómo están construidos los edificios?',
+      options: [
+        QuizOption(text: 'Sí', points: 10),
+        QuizOption(text: 'A veces', points: 6),
+        QuizOption(text: 'No', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Disfrutas dibujar, imaginar o planificar espacios?',
+      options: [
+        QuizOption(text: 'Sí, bastante', points: 10),
+        QuizOption(text: 'Algo', points: 6),
+        QuizOption(text: 'Poco', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te gustaría participar en proyectos de construcción o urbanismo?',
+      options: [
+        QuizOption(text: 'Sí, mucho', points: 10),
+        QuizOption(text: 'Tal vez', points: 6),
+        QuizOption(text: 'No realmente', points: 2),
+      ],
+    ),
+  ],
+  '19': [
+    QuizQuestion(
+      question: '¿Te gustan los animales y disfrutas cuidarlos?',
+      options: [
+        QuizOption(text: 'Sí, mucho', points: 10),
+        QuizOption(text: 'Sí, algo', points: 6),
+        QuizOption(text: 'No mucho', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te gustaría aprender sobre salud y bienestar animal?',
+      options: [
+        QuizOption(text: 'Sí, bastante', points: 10),
+        QuizOption(text: 'Algo', points: 6),
+        QuizOption(text: 'No mucho', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te sientes cómodo trabajando con distintos tipos de animales?',
+      options: [
+        QuizOption(text: 'Sí', points: 10),
+        QuizOption(text: 'Depende', points: 6),
+        QuizOption(text: 'No mucho', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te gustaría ayudar a mascotas enfermas o heridas?',
+      options: [
+        QuizOption(text: 'Sí, totalmente', points: 10),
+        QuizOption(text: 'Sí, un poco', points: 6),
+        QuizOption(text: 'No realmente', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te interesan temas de anatomía, salud y nutrición animal?',
+      options: [
+        QuizOption(text: 'Sí, mucho', points: 10),
+        QuizOption(text: 'Algo', points: 6),
+        QuizOption(text: 'Poco', points: 2),
+      ],
+    ),
+    QuizQuestion(
+      question: '¿Te ves trabajando en clínicas veterinarias o rescate animal?',
+      options: [
+        QuizOption(text: 'Sí, claro', points: 10),
+        QuizOption(text: 'Tal vez', points: 6),
+        QuizOption(text: 'No mucho', points: 2),
+      ],
+    ),
   ],
 };
-
 const Map<String, List<String>> mockDragItems = {
   '1': [
     'Código',

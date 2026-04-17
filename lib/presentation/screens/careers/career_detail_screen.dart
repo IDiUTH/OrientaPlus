@@ -8,6 +8,7 @@ import '../../../domain/entities/quiz_question.dart';
 import '../../widgets/drag_item_card.dart';
 import '../../widgets/fact_chip.dart';
 import '../../widgets/quiz_option_card.dart';
+import 'widgets/career_game_tab.dart';
 
 class CareerDetailScreen extends StatefulWidget {
   const CareerDetailScreen({
@@ -127,66 +128,148 @@ class _CareerDetailScreenState extends State<CareerDetailScreen> {
           headerSliverBuilder: (context, innerBoxIsScrolled) {
             return [
               SliverAppBar(
-                expandedHeight: 240,
+                expandedHeight: 200,
                 pinned: true,
                 backgroundColor: color,
                 foregroundColor: Colors.white,
+                elevation: 0,
                 flexibleSpace: FlexibleSpaceBar(
-                  titlePadding: const EdgeInsets.fromLTRB(20, 0, 20, 16),
-                  title: Text(
-                    widget.career.title,
-                    style: const TextStyle(
-                      color: Colors.white,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                  background: Padding(
-                    padding: const EdgeInsets.fromLTRB(20, 70, 20, 24),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
+                  collapseMode: CollapseMode.parallax,
+                  background: Container(
+                    color: color,
+                    child: Stack(
                       children: [
-                        Container(
-                          width: 64,
-                          height: 64,
-                          decoration: BoxDecoration(
-                            color: Colors.white.withOpacity(0.16),
-                            borderRadius: BorderRadius.circular(20),
-                          ),
-                          child: Icon(
-                            _getCareerIcon(widget.career.iconName),
-                            color: Colors.white,
-                            size: 34,
-                          ),
-                        ),
-                        const SizedBox(height: 18),
-                        Text(
-                          widget.career.area,
-                          style: const TextStyle(
-                            color: Colors.white,
-                            fontSize: 16,
+                        Positioned.fill(
+                          child: Container(
+                            decoration: BoxDecoration(
+                              color: color,
+                              gradient: LinearGradient(
+                                begin: Alignment.topCenter,
+                                end: Alignment.bottomCenter,
+                                colors: [
+                                  color,
+                                  color.withOpacity(0.95),
+                                ],
+                              ),
+                            ),
                           ),
                         ),
-                        const SizedBox(height: 8),
-                        Text(
-                          widget.career.description,
-                          maxLines: 2,
-                          overflow: TextOverflow.ellipsis,
-                          style: const TextStyle(
-                            color: Colors.white,
-                            fontSize: 15,
+                        SafeArea(
+                          bottom: false,
+                          child: Padding(
+                            padding: const EdgeInsets.symmetric(
+                              horizontal: 20,
+                              vertical: 12,
+                            ),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.start,
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Container(
+                                  width: 40,
+                                  height: 40,
+                                  decoration: BoxDecoration(
+                                    color: Colors.white.withOpacity(0.2),
+                                    borderRadius: BorderRadius.circular(10),
+                                  ),
+                                  child: Icon(
+                                    _getCareerIcon(widget.career.iconName),
+                                    color: Colors.white,
+                                    size: 22,
+                                  ),
+                                ),
+                                const SizedBox(height: 12),
+                                Text(
+                                  widget.career.area,
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: const TextStyle(
+                                    color: Colors.white,
+                                    fontSize: 12,
+                                    fontWeight: FontWeight.w600,
+                                    letterSpacing: 0.3,
+                                  ),
+                                ),
+                                const SizedBox(height: 4),
+                                Text(
+                                  widget.career.title,
+                                  maxLines: 2,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: const TextStyle(
+                                    color: Colors.white,
+                                    fontWeight: FontWeight.bold,
+                                    fontSize: 18,
+                                    height: 1.1,
+                                  ),
+                                ),
+                              ],
+                            ),
                           ),
                         ),
                       ],
                     ),
                   ),
                 ),
-                bottom: const TabBar(
-                  isScrollable: true,
-                  tabs: [
-                    Tab(text: '¿Sabías que...?'),
-                    Tab(text: 'Reflexiona'),
-                    Tab(text: '¡Juega!'),
-                  ],
+                bottom: PreferredSize(
+                  preferredSize: const Size.fromHeight(56),
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 12,
+                      vertical: 8,
+                    ),
+                    child: Container(
+                      height: 44,
+                      decoration: BoxDecoration(
+                        color: Colors.white.withOpacity(0.15),
+                        borderRadius: BorderRadius.circular(12),
+                        border: Border.all(
+                          color: Colors.white.withOpacity(0.25),
+                          width: 1.5,
+                        ),
+                      ),
+                      child: TabBar(
+                        indicatorSize: TabBarIndicatorSize.tab,
+                        indicator: BoxDecoration(
+                          color: Colors.white.withOpacity(0.98),
+                          borderRadius: BorderRadius.circular(9),
+                        ),
+                        indicatorPadding: const EdgeInsets.all(4),
+                        labelColor: color,
+                        unselectedLabelColor: Colors.white.withOpacity(0.9),
+                        labelStyle: const TextStyle(
+                          fontWeight: FontWeight.bold,
+                          fontSize: 11,
+                          height: 1.0,
+                        ),
+                        unselectedLabelStyle: const TextStyle(
+                          fontWeight: FontWeight.w600,
+                          fontSize: 11,
+                          height: 1.0,
+                        ),
+                        dividerColor: Colors.transparent,
+                        tabs: const [
+                          Tab(
+                            child: FittedBox(
+                              fit: BoxFit.scaleDown,
+                              child: Text('¿Sabías que...?'),
+                            ),
+                          ),
+                          Tab(
+                            child: FittedBox(
+                              fit: BoxFit.scaleDown,
+                              child: Text('Reflexiona'),
+                            ),
+                          ),
+                          Tab(
+                            child: FittedBox(
+                              fit: BoxFit.scaleDown,
+                              child: Text('¡Juega!'),
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
                 ),
               ),
             ];
@@ -198,32 +281,11 @@ class _CareerDetailScreenState extends State<CareerDetailScreen> {
               ),
               _ReflectTab(
                 questions: _questions,
-                selectedAnswers: _selectedAnswers,
-                totalScore: _totalScore,
-                affinityMessage: _affinityMessage,
-                onSelectOption: (questionIndex, optionIndex) {
-                  setState(() {
-                    _selectedAnswers[questionIndex] = optionIndex;
-                  });
-                },
               ),
-              _PlayTab(
-                dragItems: _dragItems,
-                matchedItems: _matchedItems,
-                onAcceptItem: (item) {
-                  if (_matchedItems.contains(item)) return;
-
-                  setState(() {
-                    _matchedItems.add(item);
-                  });
-                },
-                onReset: () {
-                  setState(() {
-                    _matchedItems.clear();
-                  });
-                },
-              ),
-            ],
+              CareerGameTab(
+              career: widget.career,
+            ),
+                        ],
           ),
         ),
       ),
@@ -327,24 +389,73 @@ class _DidYouKnowTab extends StatelessWidget {
   }
 }
 
-class _ReflectTab extends StatelessWidget {
+class _ReflectTab extends StatefulWidget {
   const _ReflectTab({
     required this.questions,
-    required this.selectedAnswers,
-    required this.totalScore,
-    required this.affinityMessage,
-    required this.onSelectOption,
   });
 
   final List<QuizQuestion> questions;
-  final Map<int, int> selectedAnswers;
-  final int totalScore;
-  final String affinityMessage;
-  final void Function(int questionIndex, int optionIndex) onSelectOption;
+
+  @override
+  State<_ReflectTab> createState() => _ReflectTabState();
+}
+
+class _ReflectTabState extends State<_ReflectTab> {
+  final Map<int, int> _selectedAnswers = {};
+  bool _showResult = false;
+
+  int get _totalScore {
+    int score = 0;
+
+    for (final entry in _selectedAnswers.entries) {
+      final questionIndex = entry.key;
+      final optionIndex = entry.value;
+
+      if (questionIndex < widget.questions.length &&
+          optionIndex < widget.questions[questionIndex].options.length) {
+        score += widget.questions[questionIndex].options[optionIndex].points;
+      }
+    }
+
+    return score;
+  }
+
+  String get _affinityMessage {
+    final totalPossible = widget.questions.length * 10;
+
+    if (widget.questions.isEmpty) {
+      return 'Pronto agregaremos un test para esta carrera.';
+    }
+
+    if (_totalScore >= totalPossible * 0.8) {
+      return 'Tienes una afinidad alta con esta carrera.';
+    }
+
+    if (_totalScore >= totalPossible * 0.5) {
+      return 'Tienes una afinidad media con esta carrera.';
+    }
+
+    return 'Tu afinidad actual es inicial, pero puedes seguir explorando.';
+  }
+
+  void _calculateResult() {
+    if (_selectedAnswers.length != widget.questions.length) {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(
+          content: Text('Responde las 6 preguntas antes de ver tu resultado.'),
+        ),
+      );
+      return;
+    }
+
+    setState(() {
+      _showResult = true;
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
-    if (questions.isEmpty) {
+    if (widget.questions.isEmpty) {
       return const Center(
         child: Padding(
           padding: EdgeInsets.all(24),
@@ -359,34 +470,14 @@ class _ReflectTab extends StatelessWidget {
     return ListView(
       padding: const EdgeInsets.all(20),
       children: [
-        Card(
-          child: Padding(
-            padding: const EdgeInsets.all(18),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Text(
-                  'Tu afinidad actual',
-                  style: Theme.of(context).textTheme.titleLarge,
-                ),
-                const SizedBox(height: 10),
-                Text(
-                  'Puntaje: $totalScore',
-                  style: Theme.of(context).textTheme.titleMedium,
-                ),
-                const SizedBox(height: 8),
-                Text(
-                  affinityMessage,
-                  style: Theme.of(context).textTheme.bodyLarge,
-                ),
-              ],
-            ),
-          ),
+        Text(
+          'Responde las siguientes preguntas para conocer tu afinidad con esta carrera.',
+          style: Theme.of(context).textTheme.bodyLarge,
         ),
         const SizedBox(height: 20),
-        ...List.generate(questions.length, (questionIndex) {
-          final question = questions[questionIndex];
-          final selectedOption = selectedAnswers[questionIndex];
+        ...List.generate(widget.questions.length, (questionIndex) {
+          final question = widget.questions[questionIndex];
+          final selectedOption = _selectedAnswers[questionIndex];
 
           return Padding(
             padding: const EdgeInsets.only(bottom: 18),
@@ -397,7 +488,7 @@ class _ReflectTab extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      'Pregunta ${questionIndex + 1}',
+                      'Pregunta ${questionIndex + 1} de ${widget.questions.length}',
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                             color: AppColors.teal,
                             fontWeight: FontWeight.w700,
@@ -418,7 +509,10 @@ class _ReflectTab extends StatelessWidget {
                           text: option.text,
                           isSelected: selectedOption == optionIndex,
                           onTap: () {
-                            onSelectOption(questionIndex, optionIndex);
+                            setState(() {
+                              _selectedAnswers[questionIndex] = optionIndex;
+                              _showResult = false;
+                            });
                           },
                         ),
                       );
@@ -429,11 +523,42 @@ class _ReflectTab extends StatelessWidget {
             ),
           );
         }),
+        const SizedBox(height: 10),
+        ElevatedButton(
+          onPressed: _calculateResult,
+          child: const Text('Ver resultado'),
+        ),
+        const SizedBox(height: 20),
+        if (_showResult)
+          Card(
+            child: Padding(
+              padding: const EdgeInsets.all(18),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    'Tu resultado',
+                    style: Theme.of(context).textTheme.titleLarge,
+                  ),
+                  const SizedBox(height: 10),
+                  Text(
+                    'Puntaje: $_totalScore / ${widget.questions.length * 10}',
+                    style: Theme.of(context).textTheme.titleMedium,
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    _affinityMessage,
+                    style: Theme.of(context).textTheme.bodyLarge,
+                  ),
+                ],
+              ),
+            ),
+          ),
+        const SizedBox(height: 30),
       ],
     );
   }
 }
-
 class _PlayTab extends StatelessWidget {
   const _PlayTab({
     required this.dragItems,
@@ -484,11 +609,11 @@ class _PlayTab extends StatelessWidget {
           builder: (context, candidateData, rejectedData) {
             return AnimatedContainer(
               duration: const Duration(milliseconds: 220),
-              height: 170,
-              padding: const EdgeInsets.all(18),
+              height: 140,
+              padding: const EdgeInsets.all(16),
               decoration: BoxDecoration(
                 color: AppColors.teal.withOpacity(0.08),
-                borderRadius: BorderRadius.circular(24),
+                borderRadius: BorderRadius.circular(20),
                 border: Border.all(
                   color: AppColors.teal,
                   width: 2,
@@ -500,19 +625,19 @@ class _PlayTab extends StatelessWidget {
                       children: [
                         const Icon(
                           Icons.flag_rounded,
-                          size: 46,
+                          size: 38,
                           color: AppColors.teal,
-                        ),
-                        const SizedBox(height: 10),
-                        Text(
-                          'Zona de misión',
-                          style: Theme.of(context).textTheme.titleLarge,
                         ),
                         const SizedBox(height: 6),
                         Text(
-                          'Suelta aquí los conceptos correctos.',
+                          'Zona de misión',
+                          style: Theme.of(context).textTheme.titleMedium,
+                        ),
+                        const SizedBox(height: 3),
+                        Text(
+                          'Suelta aquí los conceptos.',
                           textAlign: TextAlign.center,
-                          style: Theme.of(context).textTheme.bodyMedium,
+                          style: Theme.of(context).textTheme.bodySmall,
                         ),
                       ],
                     )
