@@ -57,10 +57,25 @@ final appRouterProvider = Provider<GoRouter>((ref) {
         builder: (context, state) => const HomeScreen(),
       ),
       GoRoute(
-        path: RouteNames.careerDetail,
-        name: 'career-detail',
-        builder: (context, state) => const CareerDetailScreen(),
+          path: RouteNames.careerDetail,
+          name: 'career-detail',
+          builder: (context, state) {
+            final extra = state.extra;
+
+            if (extra == null) {
+              return const Scaffold(
+                body: Center(
+                  child: Text('No se recibió información de la carrera.'),
+                ),
+              );
+            }
+
+            return CareerDetailScreen(
+              career: extra as dynamic,
+            );
+          },
       ),
+      
       GoRoute(
         path: RouteNames.pets,
         name: 'pets',

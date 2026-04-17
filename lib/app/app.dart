@@ -13,9 +13,9 @@ class VocaPathApp extends ConsumerWidget {
 
     return MaterialApp.router(
       debugShowCheckedModeBanner: false,
-      title: 'VocaPath',
+      title: 'OrientaPlus',
       theme: AppTheme.lightTheme,
       routerConfig: router,
     );
   }
-}
+} 

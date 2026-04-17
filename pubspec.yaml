@@ -42,7 +42,7 @@ dependencies:
 
   # Módulo mascotas
   google_maps_flutter: ^2.11.0
-  geolocator: ^14.0.2
+  geolocator: ^13.0.2
   image_picker: ^1.2.0
 
   # Gráficas
