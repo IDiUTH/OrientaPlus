@@ -55,6 +55,11 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
   Widget build(BuildContext context) {
     final authRepository = ref.watch(authRepositoryProvider);
     final user = authRepository.currentUser;
+    final displayName = user?.displayName?.trim();
+
+    final greetingName = (displayName != null && displayName.isNotEmpty)
+    ? displayName
+    : 'Estudiante';
     final featuredCareers =
         mockCareers.where((career) => career.isFeatured).toList();
 
@@ -81,12 +86,10 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
-                                Text(
-                                  'Hola${user?.email != null ? ', ${user!.email}' : ''}',
-                                  style: Theme.of(context)
-                                      .textTheme
-                                      .headlineMedium,
-                                ),
+                              Text(
+                                'Hola,\n$greetingName',
+                                style: Theme.of(context).textTheme.headlineMedium,
+                              ),
                                 const SizedBox(height: 6),
                                 Text(
                                   'Explora carreras y descubre cuál conecta mejor contigo.',

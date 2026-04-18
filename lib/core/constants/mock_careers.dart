@@ -49,15 +49,7 @@ const List<Career> mockCareers = [
     colorHex: '#17A589',
     type: CareerType.health,
   ),
-  Career(
-    id: '6',
-    title: 'Marketing',
-    area: 'Negocios',
-    description: 'Crea estrategias para conectar marcas con personas.',
-    iconName: 'campaign',
-    colorHex: '#E67E22',
-    type: CareerType.business,
-  ),
+ 
   Career(
     id: '7',
     title: 'Diseño Gráfico',
@@ -85,24 +77,8 @@ const List<Career> mockCareers = [
     colorHex: '#E67E22',
     type: CareerType.business,
   ),
-  Career(
-    id: '10',
-    title: 'Periodismo',
-    area: 'Comunicación',
-    description: 'Investiga, redacta y comunica información de interés.',
-    iconName: 'article',
-    colorHex: '#1B3A6B',
-    type: CareerType.creative,
-  ),
-  Career(
-    id: '11',
-    title: 'Odontología',
-    area: 'Salud',
-    description: 'Cuida la salud bucal y realiza tratamientos dentales.',
-    iconName: 'health',
-    colorHex: '#17A589',
-    type: CareerType.health,
-  ),
+ 
+  
   Career(
     id: '12',
     title: 'Ingeniería Civil',
@@ -112,60 +88,12 @@ const List<Career> mockCareers = [
     colorHex: '#E67E22',
     type: CareerType.other,
   ),
-  Career(
-    id: '13',
-    title: 'Pedagogía',
-    area: 'Educación',
-    description: 'Forma estudiantes y mejora procesos de enseñanza.',
-    iconName: 'school',
-    colorHex: '#1B3A6B',
-    type: CareerType.other,
-  ),
-  Career(
-    id: '14',
-    title: 'Enfermería',
-    area: 'Salud',
-    description: 'Brinda atención y acompañamiento clínico a pacientes.',
-    iconName: 'local_hospital',
-    colorHex: '#17A589',
-    type: CareerType.health,
-  ),
-  Career(
-    id: '15',
-    title: 'Relaciones Internacionales',
-    area: 'Social',
-    description: 'Analiza diplomacia, cooperación y política global.',
-    iconName: 'public',
-    colorHex: '#E67E22',
-    type: CareerType.law,
-  ),
-  Career(
-    id: '16',
-    title: 'Biología',
-    area: 'Ciencia',
-    description: 'Estudia los seres vivos y su entorno.',
-    iconName: 'biotech',
-    colorHex: '#1B3A6B',
-    type: CareerType.health,
-  ),
-  Career(
-    id: '17',
-    title: 'Turismo',
-    area: 'Servicios',
-    description: 'Diseña experiencias y gestiona destinos turísticos.',
-    iconName: 'flight_takeoff',
-    colorHex: '#17A589',
-    type: CareerType.business,
-  ),
-  Career(
-    id: '18',
-    title: 'Ingeniería Industrial',
-    area: 'Ingeniería',
-    description: 'Optimiza procesos, calidad y productividad.',
-    iconName: 'precision_manufacturing',
-    colorHex: '#E67E22',
-    type: CareerType.technology,
-  ),
+ 
+  
+  
+ 
+  
+ 
   Career(
     id: '19',
     title: 'Veterinaria',
@@ -175,13 +103,5 @@ const List<Career> mockCareers = [
     colorHex: '#1B3A6B',
     type: CareerType.health,
   ),
-  Career(
-    id: '20',
-    title: 'Comunicación Audiovisual',
-    area: 'Comunicación',
-    description: 'Produce contenido visual, sonoro y multimedia.',
-    iconName: 'movie',
-    colorHex: '#17A589',
-    type: CareerType.creative,
-  ),
+  
 ];

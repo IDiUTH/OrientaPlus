@@ -11,6 +11,7 @@ abstract class AuthRepository {
   });
 
   Future<UserCredential> createUserWithEmailAndPassword({
+    required String name,
     required String email,
     required String password,
   });

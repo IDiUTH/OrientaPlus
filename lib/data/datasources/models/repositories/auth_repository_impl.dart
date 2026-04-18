@@ -35,14 +35,20 @@ class AuthRepositoryImpl implements AuthRepository {
 
   @override
   Future<UserCredential> createUserWithEmailAndPassword({
+    required String name,
     required String email,
     required String password,
   }) async {
     try {
-      return await _firebaseAuth.createUserWithEmailAndPassword(
+      final credential = await _firebaseAuth.createUserWithEmailAndPassword(
         email: email,
         password: password,
       );
+
+      await credential.user?.updateDisplayName(name.trim());
+      await credential.user?.reload();
+
+      return credential;
     } on FirebaseAuthException {
       rethrow;
     } catch (_) {

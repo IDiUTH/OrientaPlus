@@ -33,7 +33,7 @@ class _SplashScreenState extends State<SplashScreen> {
     return Scaffold(
       body: Center(
         child: Text(
-          'VocaPath',
+          'OrientaPlus',
           style: Theme.of(context).textTheme.headlineLarge,
         ),
       ),

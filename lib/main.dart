@@ -15,7 +15,7 @@ Future<void> main() async {
       options: DefaultFirebaseOptions.currentPlatform,
     );
 
-    runApp(const ProviderScope(child: VocaPathApp()));
+    runApp(const ProviderScope(child: OrientaPlusApp()));
   } catch (e, stackTrace) {
     // Captura errores críticos de arranque.
     debugPrint('Error al inicializar la aplicación: $e');
@@ -27,7 +27,7 @@ Future<void> main() async {
         home: Scaffold(
           body: Center(
             child: Text(
-              'Ocurrió un error al iniciar VocaPath.',
+              'Ocurrió un error al iniciar OrientaPlus.',
               textAlign: TextAlign.center,
             ),
           ),

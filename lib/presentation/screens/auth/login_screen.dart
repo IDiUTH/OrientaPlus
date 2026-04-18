@@ -14,18 +14,21 @@ class LoginScreen extends ConsumerStatefulWidget {
 class _LoginScreenState extends ConsumerState<LoginScreen> {
   final _formKey = GlobalKey<FormState>();
 
-  final _emailController = TextEditingController();
-  final _passwordController = TextEditingController();
+  final _nameController = TextEditingController();
+final _emailController = TextEditingController();
+final _passwordController = TextEditingController();
 
   bool _isRegisterMode = false;
   bool _obscurePassword = true;
 
   @override
-  void dispose() {
-    _emailController.dispose();
-    _passwordController.dispose();
-    super.dispose();
-  }
+  @override
+    void dispose() {
+      _nameController.dispose();
+      _emailController.dispose();
+      _passwordController.dispose();
+      super.dispose();
+    }
 
   String _mapFirebaseAuthError(Object error) {
     if (error is FirebaseAuthException) {
@@ -60,16 +63,18 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
 
     try {
       if (_isRegisterMode) {
-        await notifier.signUp(
-          email: _emailController.text,
-          password: _passwordController.text,
-        );
-      } else {
-        await notifier.signIn(
-          email: _emailController.text,
-          password: _passwordController.text,
-        );
-      }
+        
+  await notifier.signUp(
+    name: _nameController.text,
+    email: _emailController.text,
+    password: _passwordController.text,
+  );
+} else {
+  await notifier.signIn(
+    email: _emailController.text,
+    password: _passwordController.text,
+  );
+}
     } catch (_) {
       // El estado de error se maneja con Riverpod.
     }
@@ -110,7 +115,7 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     Text(
-                      'VocaPath',
+                      'OrientaPlus',
                       textAlign: TextAlign.center,
                       style: Theme.of(context).textTheme.headlineMedium,
                     ),
@@ -123,7 +128,31 @@ class _LoginScreenState extends ConsumerState<LoginScreen> {
                       style: Theme.of(context).textTheme.bodyMedium,
                     ),
                     const SizedBox(height: 28),
+                    if (_isRegisterMode) ...[
+                      TextFormField(
+                        controller: _nameController,
+                        decoration: const InputDecoration(
+                          labelText: 'Nombre completo',
+                          prefixIcon: Icon(Icons.person_outline),
+                        ),
+                        validator: (value) {
+                          if (!_isRegisterMode) return null;
+
+                          if (value == null || value.trim().isEmpty) {
+                            return 'Ingresa tu nombre.';
+                          }
+
+                          if (value.trim().length < 3) {
+                            return 'Ingresa un nombre válido.';
+                          }
+
+                          return null;
+                        },
+                      ),
+                      const SizedBox(height: 16),
+                    ],
                     TextFormField(
+                        
                       controller: _emailController,
                       keyboardType: TextInputType.emailAddress,
                       decoration: const InputDecoration(

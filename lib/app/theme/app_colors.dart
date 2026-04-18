@@ -3,7 +3,7 @@ import 'package:flutter/material.dart';
 class AppColors {
   AppColors._();
 
-  // Colores principales de VocaPath
+  // Colores principales de OrientaPlus
   static const Color navy = Color(0xFF1B3A6B);
   static const Color teal = Color(0xFF17A589);
   static const Color orange = Color(0xFFE67E22);

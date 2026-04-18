@@ -41,22 +41,24 @@ class AuthNotifier extends StateNotifier<AsyncValue<void>> {
     }
   }
 
-  Future<void> signUp({
-    required String email,
-    required String password,
-  }) async {
-    state = const AsyncLoading();
+Future<void> signUp({
+  required String name,
+  required String email,
+  required String password,
+}) async {
+  state = const AsyncLoading();
 
-    try {
-      await _repository.createUserWithEmailAndPassword(
-        email: email.trim(),
-        password: password.trim(),
-      );
-      state = const AsyncData(null);
-    } catch (e, stackTrace) {
-      state = AsyncError(e, stackTrace);
-    }
+  try {
+    await _repository.createUserWithEmailAndPassword(
+      name: name.trim(),
+      email: email.trim(),
+      password: password.trim(),
+    );
+    state = const AsyncData(null);
+  } catch (e, stackTrace) {
+    state = AsyncError(e, stackTrace);
   }
+}
 
   Future<void> signOut() async {
     state = const AsyncLoading();

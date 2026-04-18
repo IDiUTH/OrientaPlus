@@ -4,8 +4,8 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../routes/app_router.dart';
 import 'theme/app_theme.dart';
 
-class VocaPathApp extends ConsumerWidget {
-  const VocaPathApp({super.key});
+class OrientaPlusApp extends ConsumerWidget {
+  const OrientaPlusApp({super.key});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {

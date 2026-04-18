@@ -158,8 +158,8 @@ class _CareerDetailScreenState extends State<CareerDetailScreen> {
                           bottom: false,
                           child: Padding(
                             padding: const EdgeInsets.symmetric(
-                              horizontal: 20,
-                              vertical: 12,
+                              horizontal: 50,
+                              vertical: 32,
                             ),
                             child: Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
